@@ -8,8 +8,8 @@ A security management system designed to streamline visitor entry, credential ve
 
 ## Team Members
 
-hxn
-mxm
-mnb
-osmn
-umr
+hassan
+meesum
+muneeb
+usman
+umar
