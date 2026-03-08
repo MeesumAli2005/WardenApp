@@ -157,30 +157,30 @@ _Add UML diagrams here or link images from the repository._
 | US-09 | As the system, I want to flag visitors who arrive outside their approved time window and block visitors whose approvals have expired so that invalid entries are prevented. | 5 | High | High | Before Halfway Checkpoint | To Do |
 | US-10 | As a security guard, I want to log a visitor’s entry time and have the system mark them as “Inside Campus” so that entry records and occupancy remain accurate. | 3 | Medium | High | Before Halfway Checkpoint | To Do |
 | US-11 | As a security guard, I want to log a visitor’s exit time so that the visit record is completed correctly. | 3 | Medium | High | Before Halfway Checkpoint | To Do |
+| US-13 | As the system, I want to alert guards when a restricted individual attempts entry and deny entry regardless of approval status so that blacklist rules are always enforced. | 5 | High | High | Before Halfway Checkpoint | To Do |
 | US-14 | As a student, I want to request one guest pass at a time that becomes valid only after approval so that I can invite a guest through the proper campus process without violating guest-pass rules. | 5 | High | High | Before Halfway Checkpoint | To Do |
 | US-17 | As a faculty/staff member, I want to submit a visitor request with the visitor’s name, contact details, purpose of visit, and visit date/time and receive a unique request ID so that my visitor can be reviewed and tracked before arrival. | 5 | Medium | High | Before Halfway Checkpoint | To Do |
 | US-18 | As a faculty/staff member, I want to track my visitor request status as Pending, Approved, Rejected, or Expired so that I know the outcome of each request. | 3 | Low | High | Before Halfway Checkpoint | To Do |
+| US-25 | As the system, I want every visitor-related action, including requests, approvals, gate approvals, entries, exits, and denials, to be recorded in audit logs so that accountability is maintained. | 5 | Medium | High | Before Halfway Checkpoint | To Do |
+| US-26 | As a security administrator, I want only authorized administrators to have access to audit logs so that sensitive visitor records remain protected. | 3 | Medium | High | Before Halfway Checkpoint | To Do |
 
 ### Product Backlog – Project Part 2
 | ID | User Story | Story Points | Risk | Priority | Checkpoint Target | Status |
 |----|------------|--------------|------|----------|-------------------|--------|
-| US-12 | As a security guard, I want to submit an ad-hoc request for an unregistered visitor so that genuine walk-in visitors can still be considered for entry. | 5 | Medium | Medium | After Halfway Checkpoint | To Do |
+| US-12 | As a security guard, I want to review and approve an ad-hoc guest at the gate when a student or staff sponsor is present, the required documents are complete, and the guest is not blacklisted so that legitimate on-site guests can be granted entry safely. | 5 | High | High | After Halfway Checkpoint | To Do |
 | US-15 | As a student, I want to view my guest history so that I can track my current and past guest activity. | 3 | Low | Medium | After Halfway Checkpoint | To Do |
 | US-16 | As a student, I want to receive notifications about guest pass approvals, rejections, and overstays so that I stay informed about my guest activity. | 3 | Medium | Medium | After Halfway Checkpoint | To Do |
-| US-19 | As a faculty/staff member, I want to approve or reject ad-hoc requests for visitors I am sponsoring so that walk-in visitors linked to me can be handled responsibly. | 5 | Medium | Medium | After Halfway Checkpoint | To Do |
+| US-19 | As a faculty/staff member, I want to sponsor or bring a guest to the gate for review so that the guest can be considered for entry through the proper approval process. | 3 | Medium | Medium | After Halfway Checkpoint | To Do |
 | US-20 | As a faculty/staff member, I want to request extended visit time for a guest so that longer visits can be accommodated when justified. | 3 | Medium | Medium | After Halfway Checkpoint | To Do |
-| US-21 | As a staff member or security administrator, I want to create an event with its name, date, time, and guest list and bulk approve all associated guests so that event visitors can be managed efficiently. | 5 | High | Medium | After Halfway Checkpoint | To Do |
-| US-22 | As a security guard, I want to verify an event guest’s identification at the gate so that only valid event guests are admitted. | 3 | Medium | Medium | After Halfway Checkpoint | To Do |
-| US-23 | As the system, I want a verified event guest to be automatically marked as approved for entry after identification is checked so that the guest’s gate status updates immediately. | 3 | Medium | Medium | After Halfway Checkpoint | To Do |
-| US-25 | As the system, I want every visitor-related action, including requests, approvals, ad-hoc decisions, entries, exits, and denials, to be recorded in audit logs so that accountability is maintained. | 5 | Medium | High | Before Halfway Checkpoint | To Do |
-| US-26 | As a security administrator, I want only authorized administrators to have access to audit logs so that sensitive visitor records remain protected. | 3 | Medium | High | Before Halfway Checkpoint | To Do |
+| US-21 | As a staff member or security administrator, I want to create an event with its name, date, time, and guest list so that event visitors can be organized for bulk review and entry. | 5 | Medium | Medium | After Halfway Checkpoint | To Do |
+| US-22 | As a security administrator, I want to bulk approve all guests associated with an event so that event access can be managed efficiently. | 5 | High | Medium | After Halfway Checkpoint | To Do |
+| US-23 | As a security guard, I want to verify an event guest’s identification at the gate and have the system mark the verified guest as approved for entry so that only valid event guests are admitted efficiently. | 3 | Medium | Medium | After Halfway Checkpoint | To Do |
+| US-24 | As a security administrator, I want to approve or reject guest requests at any time so that exceptional, pre-arrival, or escalated cases can be handled under administrative control. | 5 | Medium | High | Before Halfway Checkpoint | To Do |
 | US-27 | As a security administrator, I want to generate reports such as daily visitors and current visitors so that I can monitor campus access activity. | 3 | Medium | Medium | After Halfway Checkpoint | To Do |
 
 ### Product Backlog – Project Part 3
 | ID | User Story | Story Points | Risk | Priority | Checkpoint Target | Status |
 |----|------------|--------------|------|----------|-------------------|--------|
-| US-13 | As the system, I want to alert guards when a restricted individual attempts entry and deny entry regardless of approval status so that blacklist rules are always enforced. | 5 | High | High | Before Halfway Checkpoint | To Do |
-| US-24 | As a security administrator, I want to approve or reject escalated or unassigned ad-hoc visitor requests so that exceptional walk-in cases can still be handled under administrative control. | 5 | Medium | Medium | After Halfway Checkpoint | To Do |
 | US-28 | As a security administrator, I want the system to flag visitors without a recorded exit and show current campus occupancy so that unresolved gate records can be identified quickly. | 3 | Medium | Medium | After Halfway Checkpoint | To Do |
 | US-29 | As the system, I want to detect when a guest remains on campus beyond the approved time so that overstays are identified automatically. | 5 | High | Medium | After Halfway Checkpoint | To Do |
 | US-30 | As the system, I want to notify the responsible student or staff member when their guest overstays so that they can respond promptly. | 3 | Medium | Medium | After Halfway Checkpoint | To Do |
