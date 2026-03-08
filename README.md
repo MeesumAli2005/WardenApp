@@ -8,7 +8,7 @@ A security management system designed to streamline visitor entry, credential ve
 
 ## Team Members
 
-| Sr. No. | Name   |
+| Roll. No. | Name   |
 |--------:|--------|
 | 27100130 | Hassan Ahmed |
 | 27100134 | Meesum Ali|
