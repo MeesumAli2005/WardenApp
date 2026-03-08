@@ -8,12 +8,13 @@ A security management system designed to streamline visitor entry, credential ve
 
 ## Team Members
 
-hassan
-meesum
-muneeb
-usman
-umar
-
+| Sr. No. | Name   |
+|--------:|--------|
+| 27100130 | Hassan Ahmed |
+| 27100134 | Meesum Ali|
+| 27100071 | Muneeb Ul Haq|
+| 27100141 | Usman Ahmed |
+| 27100128 | Umar Iftikhar  |
 
 ## Product Backlog
 
