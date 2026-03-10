@@ -7,6 +7,14 @@
 
 - [Product Backlog](#product-backlog)
 
+
+
+- [CRC Diagram](#crc-diagram)
+
+
+
+- [Storyboard](#storyboard)
+
 ---
 
 ## Team Information
@@ -92,5 +100,12 @@
 | US-31 | As a security administrator, I want to add individuals to a blacklist as temporary or permanent entries so that restricted individuals can be controlled according to severity. | 5 | High | After Halfway Checkpoint |
 
 ---
+
+
+# CRC Diagram
+
+![Project Screenshot](images/updated_crc.png)
+
+# Storyboard
 
 
