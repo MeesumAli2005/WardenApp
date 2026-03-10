@@ -157,6 +157,12 @@
 <img width="319" height="688" alt="Screenshot 2026-03-10 at 3 35 36 PM" src="https://github.com/user-attachments/assets/4c296d51-5584-41c6-9e16-f7e159b350c1" />
 <img width="332" height="718" alt="Screenshot 2026-03-10 at 3 40 08 PM" src="https://github.com/user-attachments/assets/55bba4c3-eb00-4e57-8ecb-1278e0b1b2dc" />
 
+## Flow
+<img width="931" height="902" alt="image" src="https://github.com/user-attachments/assets/dfc59d4e-cf2d-411c-a623-e00116993652" />
+<img width="1042" height="588" alt="image" src="https://github.com/user-attachments/assets/830e7a85-eb3d-4323-a132-66bfa5dfc0c7" />
+<img width="964" height="576" alt="image" src="https://github.com/user-attachments/assets/8866e58a-b66f-4fb2-8b18-3b5d6e0a318b" />
+
+
 
 
 ## Figma Link
