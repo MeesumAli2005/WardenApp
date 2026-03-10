@@ -107,6 +107,24 @@
 ![Project Screenshot](images/updated_crc.png)
 
 # Storyboard
+## Security Guard
 <img width="322" height="695" alt="Screenshot 2026-03-10 at 3 29 20 PM" src="https://github.com/user-attachments/assets/607cddfb-89f3-4934-9872-e2d36e01e10b" />
+<img width="320" height="709" alt="Screenshot 2026-03-10 at 3 29 27 PM" src="https://github.com/user-attachments/assets/be091824-41a2-4f08-99e3-8386c8c622fc" />
+<img width="324" height="693" alt="Screenshot 2026-03-10 at 3 29 34 PM" src="https://github.com/user-attachments/assets/9c8600fa-3dcf-4f8d-ae41-49cc1d288b34" />
+<img width="320" height="691" alt="Screenshot 2026-03-10 at 3 29 45 PM" src="https://github.com/user-attachments/assets/486c149f-5f41-4245-8547-16cdbead1cb8" />
+<img width="322" height="695" alt="Screenshot 2026-03-10 at 3 29 53 PM" src="https://github.com/user-attachments/assets/1e6110d0-f373-4bc8-9be0-8d3c02a79197" />
+<img width="321" height="691" alt="Screenshot 2026-03-10 at 3 30 01 PM" src="https://github.com/user-attachments/assets/260e722d-b6db-4733-a361-e3618653938e" />
+<img width="320" height="690" alt="Screenshot 2026-03-10 at 3 30 16 PM" src="https://github.com/user-attachments/assets/f05aa52b-a21f-45e5-add9-c4c835663308" />
+<img width="322" height="699" alt="Screenshot 2026-03-10 at 3 44 29 PM" src="https://github.com/user-attachments/assets/09213675-0a9b-419b-b049-0045a31f76d6" />
+<img width="309" height="669" alt="Screenshot 2026-03-10 at 4 01 45 PM" src="https://github.com/user-attachments/assets/7ec3274c-b70b-49a5-8415-a9dec35673ab" />
+
+
+##Student
+<img width="307" height="660" alt="Screenshot 2026-03-10 at 3 42 26 PM" src="https://github.com/user-attachments/assets/dd728652-0054-482b-83eb-9b6315dbd815" />
+<img width="305" height="660" alt="Screenshot 2026-03-10 at 3 42 36 PM" src="https://github.com/user-attachments/assets/de3e210a-ba47-41b4-917a-cfb8d9c6c521" />
+<img width="306" height="599" alt="Screenshot 2026-03-10 at 3 42 44 PM" src="https://github.com/user-attachments/assets/fe552031-c798-40b7-920f-6972aaaaf61b" />
+<img width="308" height="598" alt="Screenshot 2026-03-10 at 3 42 53 PM" src="https://github.com/user-attachments/assets/65b731df-e02e-42e5-989e-2624eb551c90" />
+
+
 
 
