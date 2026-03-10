@@ -107,5 +107,6 @@
 ![Project Screenshot](images/updated_crc.png)
 
 # Storyboard
+<img width="322" height="695" alt="Screenshot 2026-03-10 at 3 29 20 PM" src="https://github.com/user-attachments/assets/607cddfb-89f3-4934-9872-e2d36e01e10b" />
 
 
