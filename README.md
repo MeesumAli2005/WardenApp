@@ -133,6 +133,30 @@
 <img width="306" height="599" alt="Screenshot 2026-03-10 at 3 42 44 PM" src="https://github.com/user-attachments/assets/fe552031-c798-40b7-920f-6972aaaaf61b" />
 <img width="308" height="598" alt="Screenshot 2026-03-10 at 3 42 53 PM" src="https://github.com/user-attachments/assets/65b731df-e02e-42e5-989e-2624eb551c90" />
 
+## Security Admin
+<img width="323" height="703" alt="Screenshot 2026-03-10 at 3 33 50 PM" src="https://github.com/user-attachments/assets/bbf97e30-6c10-401c-9d8a-28271724f85d" />
+<img width="325" height="700" alt="Screenshot 2026-03-10 at 3 34 03 PM" src="https://github.com/user-attachments/assets/83b60e9d-dd18-4734-84e2-df625b5ec9e2" />
+<img width="324" height="702" alt="Screenshot 2026-03-10 at 3 34 12 PM" src="https://github.com/user-attachments/assets/6cfefef7-3409-4d63-b46e-86b46b334814" />
+<img width="326" height="703" alt="Screenshot 2026-03-10 at 3 34 25 PM" src="https://github.com/user-attachments/assets/9a8c3d18-5d85-4e4e-8e39-e4a2236fb87a" />
+<img width="323" height="704" alt="Screenshot 2026-03-10 at 3 34 34 PM" src="https://github.com/user-attachments/assets/2ac4b9e2-76a7-430d-8beb-3a284858e827" />
+<img width="323" height="701" alt="Screenshot 2026-03-10 at 3 34 50 PM" src="https://github.com/user-attachments/assets/8c48f144-4974-46e9-9780-bd8693366761" />
+<img width="316" height="687" alt="Screenshot 2026-03-10 at 3 46 07 PM" src="https://github.com/user-attachments/assets/0ff75005-44f8-497d-a1b0-c929ec694df9" />
+<img width="326" height="708" alt="Screenshot 2026-03-10 at 4 08 48 PM" src="https://github.com/user-attachments/assets/0d11435a-25d1-4a17-8fa4-7906cd89458e" />
+
+## Staff
+<img width="314" height="676" alt="Screenshot 2026-03-10 at 3 31 45 PM" src="https://github.com/user-attachments/assets/a5bb9d8e-938d-4b5d-a317-7dd76352f203" />
+<img width="315" height="676" alt="Screenshot 2026-03-10 at 3 31 54 PM" src="https://github.com/user-attachments/assets/5b5a54b4-62ed-4639-8a8a-4323fb08c44c" />
+<img width="312" height="678" alt="Screenshot 2026-03-10 at 3 32 04 PM" src="https://github.com/user-attachments/assets/9a520dd7-6083-4e45-a0db-dbc3cafded43" />
+<img width="311" height="675" alt="Screenshot 2026-03-10 at 3 32 12 PM" src="https://github.com/user-attachments/assets/1bd387ee-85f9-49e1-8496-73b73c23dd6f" />
+<img width="318" height="691" alt="Screenshot 2026-03-10 at 4 15 18 PM" src="https://github.com/user-attachments/assets/fb894a3c-03dc-4c2a-85c6-7ad245e48468" />
+
+## System admin
+<img width="316" height="683" alt="Screenshot 2026-03-10 at 3 35 12 PM" src="https://github.com/user-attachments/assets/71e8b7f2-8f8f-44fe-bf41-e0021ec79ee2" />
+<img width="317" height="688" alt="Screenshot 2026-03-10 at 3 35 21 PM" src="https://github.com/user-attachments/assets/527f4911-32f4-4013-96b4-e46be7a92f50" />
+<img width="320" height="686" alt="Screenshot 2026-03-10 at 3 35 29 PM" src="https://github.com/user-attachments/assets/22a972d2-1d2e-4134-b480-21ec53ab0771" />
+<img width="319" height="688" alt="Screenshot 2026-03-10 at 3 35 36 PM" src="https://github.com/user-attachments/assets/4c296d51-5584-41c6-9e16-f7e159b350c1" />
+<img width="332" height="718" alt="Screenshot 2026-03-10 at 3 40 08 PM" src="https://github.com/user-attachments/assets/55bba4c3-eb00-4e57-8ecb-1278e0b1b2dc" />
+
 
 
 
