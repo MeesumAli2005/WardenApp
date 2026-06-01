@@ -1,9 +1,6 @@
 # Project Documentation
 
 ## Table of Contents
-- [Team Information](#team-information)
-
-
 
 - [Product Backlog](#product-backlog)
 
@@ -15,21 +12,6 @@
 
 - [Storyboard](#storyboard)
 
----
-
-## Team Information
-- **Team Name:** warden
-
-| Name | Roll Number | GitHub ID |
-|------|-------------|-----------|
-| Hassan Ahmed | 27100130 | HASSANAHMED2004 |
-| Usman Ahmed | 27100141 | jaja-ganj |
-| Meesum Ali | 27100136 | MeesumAli2005 |
-| Umar Iftikhar | 27100128 | umarifti |
-| Muneeb Ul Haq | 27100071 | Schlawg-code |
-
-
----
 
 
 
